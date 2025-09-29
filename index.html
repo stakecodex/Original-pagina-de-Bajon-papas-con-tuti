@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bajón Papas con Tuti - Menú</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="logo.ico" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="logo.png" alt="Logo de Bajón Papas con Tuti" class="logo">
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#menu-clasicas">Clásicas</a></li>
+                <li><a href="#menu-especiales">Especiales</a></li>
+                <li><a href="#menu-extras">Extras</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="menu-container">
+        <section class="promo-video-section">
+            <h2 class="section-title">¡Descubre el Sabor que te Espera!</h2>
+            <video class="promo-video" controls autoplay muted loop>
+                <source src="promocional1.mp4" type="video/mp4">
+                <source src="promocional1.webm" type="video/webm">
+                Tu navegador no soporta el tag de video.
+            </video>
+        </section>
+
+        <h2 class="menu-title">Nuestro Menú</h2>
+
+        <section id="menu-clasicas" class="menu-section">
+            <h3 class="section-subtitle">Las Clásicas de Siempre 🤤</h3>
+            <div class="products-grid" id="clasicas"></div>
+        </section>
+
+        <section id="menu-especiales" class="menu-section">
+            <h3 class="section-subtitle">Especiales de la Casa 👑</h3>
+            <div class="products-grid" id="especiales"></div>
+        </section>
+
+        <section id="menu-extras" class="menu-section">
+            <h3 class="section-subtitle">Agrega tu Extra para Potenciar tu Bajón 💪</h3>
+            <ul class="extras-list" id="extras"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>📱 WhatsApp: <a href="https://wa.me/56948164985" target="_blank">+56 9 4816 4985</a></p>
+        <p>📸 Instagram: <a href="https://www.instagram.com/bajonpapas" target="_blank">@bajonpapas</a></p>
+        <p>🚚 Entrega gratis en Los Ángeles</p>
+        <div class="improvements-note">
+            <h4>Mejoras a aplicar:</h4>
+            <p>Revisa nuestro archivo <a href="mejoras a aplicar" download>mejoras a aplicar</a> para saber cómo vamos a mejorar.</p>
+        </div>
+    </footer>
+
+    <div class="floating-buttons-container">
+        <a href="https://wa.me/56948164985" class="whatsapp-float" target="_blank">
+            <img src="whatsapp-icon.png" alt="WhatsApp"> Pedir ahora
+        </a>
+        <div class="top-float" id="scrollTopBtn">▲</div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,341 @@
+/* Reset and General Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --primary-color: #FF6B6B; /* A more vibrant red */
+    --secondary-color: #FFD700; /* Gold */
+    --dark-bg: #121212; /* Darker background */
+    --light-gray: #E0E0E0;
+    --card-bg: #1C1C1C; /* Slightly lighter than dark-bg for cards */
+    --text-color: #F5F5F5;
+    --hover-effect: #FF8E8E; /* Lighter red for hover */
+    --box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+body {
+    background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('banner.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: var(--text-color);
+    font-family: 'Poppins', sans-serif; /* A more modern font */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1.6;
+}
+
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--hover-effect);
+}
+
+/* Header */
+header {
+    width: 100%;
+    background-color: rgba(18, 18, 18, 0.9);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: var(--box-shadow);
+}
+
+header .logo-container {
+    display: flex;
+    align-items: center;
+}
+
+header .logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    color: var(--secondary-color);
+    margin: 0;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.main-nav a {
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--light-gray);
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover {
+    color: var(--primary-color);
+}
+
+/* Main Content and Sections */
+main {
+    margin-top: 100px;
+    max-width: 1200px;
+    width: 95%;
+    padding: 2rem;
+    background-color: rgba(18, 18, 18, 0.9);
+    border-radius: 20px;
+    box-shadow: var(--box-shadow);
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--secondary-color);
+    padding-bottom: 1rem;
+}
+
+.section-subtitle {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-top: 2rem;
+    margin-bottom: 1.5rem;
+    color: var(--secondary-color);
+}
+
+.menu-section {
+    padding-top: 4rem; /* For sticky header */
+}
+
+/* Promotional Video Section */
+.promo-video-section {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.promo-video {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 15px;
+    box-shadow: var(--box-shadow);
+}
+
+/* Products Grid and Cards */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    justify-content: center;
+}
+
+.product-card {
+    background: var(--card-bg);
+    border-radius: 15px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: var(--box-shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+}
+
+.product-card h3 {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.product-card .prices {
+    font-size: 1.1rem;
+    color: var(--light-gray);
+    margin-bottom: 1.5rem;
+    white-space: pre-line;
+}
+
+.product-card button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--primary-color);
+    color: #fff;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.product-card button:hover {
+    background-color: var(--hover-effect);
+    transform: translateY(-2px);
+}
+
+/* Extras List */
+.extras-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.extras-list li {
+    background: var(--card-bg);
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+    font-weight: 600;
+    color: var(--secondary-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.extras-list li:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+.extras-list li .extra-price {
+    font-weight: normal;
+    color: var(--light-gray);
+}
+
+/* Footer */
+footer {
+    width: 100%;
+    text-align: center;
+    padding: 2rem;
+    background-color: rgba(18, 18, 18, 0.9);
+    margin-top: 3rem;
+    box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.4);
+}
+
+footer p {
+    margin: 10px 0;
+    font-size: 0.9rem;
+}
+
+.improvements-note {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--light-gray);
+    opacity: 0.7;
+}
+
+.improvements-note h4 {
+    margin-bottom: 0.5rem;
+}
+
+/* Floating Buttons */
+.floating-buttons-container {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    left: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    z-index: 1000;
+}
+
+.whatsapp-float, .top-float {
+    background-color: var(--primary-color);
+    color: #fff;
+    border-radius: 50px;
+    padding: 14px 25px;
+    font-weight: bold;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: var(--box-shadow);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.whatsapp-float {
+    background-color: #25D366; /* WhatsApp's color */
+}
+
+.whatsapp-float:hover {
+    background-color: #128C7E;
+    transform: translateY(-5px);
+}
+
+.whatsapp-float img {
+    width: 20px;
+}
+
+.top-float {
+    width: 50px;
+    height: 50px;
+    padding: 0;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    justify-content: center;
+    cursor: pointer;
+    background-color: var(--primary-color);
+}
+
+.top-float:hover {
+    background-color: var(--hover-effect);
+    transform: translateY(-5px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 1rem;
+        position: static;
+        box-shadow: none;
+    }
+    .main-nav {
+        margin-top: 1rem;
+    }
+    .main-nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+        align-items: center;
+    }
+    .product-card {
+        padding: 1.5rem;
+    }
+    .floating-buttons-container {
+        flex-direction: column-reverse;
+        right: 15px;
+        bottom: 15px;
+        left: 15px;
+    }
+    .whatsapp-float {
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+        padding: 12px;
+    }
+    .top-float {
+        position: static;
+        margin-top: 15px;
+    }
+}
+/* css fin css */
